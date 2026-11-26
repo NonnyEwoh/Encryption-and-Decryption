@@ -1,0 +1,23 @@
+# Generated plaintext and encrypted practice files
+secret_message.txt
+secret_message.enc
+decrypted_message.txt
+public_protected.txt
+public_protected.txt.gpg
+decrypted_public.txt
+
+# GPG private material and keyrings
+.gnupg/
+private*.asc
+secret*.asc
+*.key
+*.kbx
+trustdb.gpg
+pubring.kbx
+secring.gpg
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
